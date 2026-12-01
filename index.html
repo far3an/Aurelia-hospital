@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurelia Medical Center</title>
+<meta name="description" content="Aurelia Medical Center: 24/7 emergency care and 18 specialist departments under one roof.">
+<link rel="preload" as="image" href="img/lobby.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div class="loader-mark"><svg viewBox="0 0 48 48"><path d="M20 6h8v14h14v8H28v14h-8V28H6v-8h14z"/></svg></div><div class="loader-bar"><i></i></div></div>
+<div class="glow" id="glow"></div>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand"><span class="logo"><svg viewBox="0 0 48 48"><path d="M20 6h8v14h14v8H28v14h-8V28H6v-8h14z"/></svg></span><b data-i="brand">Aurelia</b><em data-i="brand2">Medical Center</em></a>
+  <nav class="links" id="links">
+    <a href="#about" data-i="n_about">About</a>
+    <a href="#departments" data-i="n_dep">Departments</a>
+    <a href="#doctors" data-i="n_doc">Doctors</a>
+    <a href="#why" data-i="n_why">Why us</a>
+    <a href="#contact" data-i="n_contact">Contact</a>
+  </nav>
+  <div class="nav-r">
+    <button class="lang" id="lang" aria-label="Language">عربي</button>
+    <a href="#book" class="btn sm" data-i="n_book">Book</a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="img/lobby.webp" alt="" fetchpriority="high"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <p class="eyebrow rv" data-i="h_eye">Open 24 / 7 · Emergency Care</p>
+    <h1 class="split" data-i="h_title">Care that feels like <span>world class.</span></h1>
+    <p class="lead rv" data-i="h_lead">18 specialist departments, advanced diagnostics and a team that treats every patient like family. All under one roof.</p>
+    <div class="cta rv">
+      <a href="#book" class="btn" data-i="h_cta1">Book an appointment</a>
+      <a href="#departments" class="btn ghost" data-i="h_cta2">Explore departments</a>
+    </div>
+  </div>
+  <a href="tel:123" class="sos"><span class="pulse"></span><b data-i="sos">Emergency</b><strong>123</strong></a>
+  <div class="scroll"><i></i></div>
+</section>
+
+<section class="stats">
+  <div><b data-n="250000" data-s="+">0</b><span data-i="s1">Patients treated</span></div>
+  <div><b data-n="17" id="depCount">0</b><span data-i="s2">Specialist departments</span></div>
+  <div><b data-n="320" data-s="+">0</b><span data-i="s3">Expert physicians</span></div>
+  <div><b data-n="24" data-s="/7">0</b><span data-i="s4">Emergency care</span></div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-img rv"><img loading="lazy" src="img/or.webp" alt="Modern operating room"><div class="badge"><b>ISO</b><span data-i="a_badge">Certified quality</span></div></div>
+  <div class="about-tx">
+    <p class="eyebrow rv" data-i="a_eye">About the hospital</p>
+    <h2 class="rv" data-i="a_title">Medicine, refined.</h2>
+    <p class="rv" data-i="a_p">Aurelia brings together advanced technology, calm modern spaces and doctors who listen. From a routine check-up to complex surgery, your whole journey stays in one place.</p>
+    <ul class="ticks rv">
+      <li data-i="a_l1">Hybrid operating theatres and robotic-assisted surgery</li>
+      <li data-i="a_l2">3T MRI, low-dose CT and digital X-ray</li>
+      <li data-i="a_l3">Private rooms and 24-hour family support</li>
+    </ul>
+  </div>
+</section>
+
+<section class="deps" id="departments">
+  <div class="sec-h">
+    <p class="eyebrow rv" data-i="d_eye">Our departments</p>
+    <h2 class="rv" data-i="d_title">Every specialty. One standard.</h2>
+  </div>
+  <div class="chips rv" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="feature">
+  <img loading="lazy" src="img/surgery.webp" alt="Surgical team at work" class="feature-bg">
+  <div class="feature-in">
+    <p class="eyebrow" data-i="f_eye">Precision in the theatre</p>
+    <h2 data-i="f_title">When every second counts, we are already ready.</h2>
+    <p data-i="f_p">A trauma team on site around the clock, with a direct line from ambulance to operating room.</p>
+  </div>
+</section>
+
+<section class="docs" id="doctors">
+  <div class="sec-h">
+    <p class="eyebrow rv" data-i="p_eye">Our doctors</p>
+    <h2 class="rv" data-i="p_title">Meet the people behind the care.</h2>
+  </div>
+  <div class="doc-row" id="docs"></div>
+</section>
+
+<section class="why" id="why">
+  <div class="sec-h"><p class="eyebrow rv" data-i="w_eye">Why Aurelia</p><h2 class="rv" data-i="w_title">Built around the patient.</h2></div>
+  <div class="why-grid" id="whyg"></div>
+</section>
+
+<section class="book" id="book">
+  <div class="book-in">
+    <div>
+      <p class="eyebrow" data-i="b_eye">Appointments</p>
+      <h2 data-i="b_title">Book your visit in a minute.</h2>
+      <p data-i="b_p">Choose a department and a time. We confirm by phone.</p>
+    </div>
+    <form id="form" novalidate>
+      <label><span data-i="f_name">Full name</span><input name="name" required autocomplete="name"></label>
+      <label><span data-i="f_phone">Phone</span><input name="phone" required type="tel" autocomplete="tel"></label>
+      <label><span data-i="f_dep">Department</span><select name="dep" id="depSel"></select></label>
+      <label><span data-i="f_date">Preferred date</span><input name="date" type="date"></label>
+      <button class="btn" type="submit" data-i="f_send">Request appointment</button>
+      <p class="ok" id="ok" hidden data-i="f_ok">Thank you. We received your request and will call you shortly.</p>
+    </form>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="foot">
+    <div><a href="#top" class="brand"><span class="logo"><svg viewBox="0 0 48 48"><path d="M20 6h8v14h14v8H28v14h-8V28H6v-8h14z"/></svg></span><b data-i="brand">Aurelia</b><em data-i="brand2">Medical Center</em></a><p data-i="ft_p">Premium care, around the clock.</p></div>
+    <div><h4 data-i="ft_c">Contact</h4><p>+20 2 0000 0000</p><p>info@aurelia-hospital.example</p><p data-i="ft_a">Cairo, Egypt</p></div>
+    <div><h4 data-i="ft_h">Hours</h4><p data-i="ft_h1">Emergency: 24 / 7</p><p data-i="ft_h2">Clinics: 9:00 to 21:00</p></div>
+  </div>
+  <p class="credit"><span data-i="ft_credit">Designed by</span> <a href="https://far3an.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Youssef Ragab</a></p>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="m-card"><button class="m-x" id="mx" aria-label="Close">×</button><img id="mimg" alt=""><div class="m-tx"><h3 id="mt"></h3><p id="md"></p><ul id="ml"></ul><a href="#book" class="btn" id="mb" data-i="mbook">Book this department</a></div></div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
